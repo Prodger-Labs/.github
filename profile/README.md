@@ -6,7 +6,7 @@ Personal engineering org for Sam Prodger: Gravitee AI agent governance work, RNL
 - Gravitee migration tooling, policy plugins and demo stacks for agent identity, MCP and LLM governance.
 - Operational tooling for Poole Lifeboat Station: crew availability, AIS tracking, wall dashboards, exercise planning.
 - Home Assistant config and automations for a Home Assistant Green running three years.
-- Infrastructure for The Interconnect, including an MCP server exposing it to agents.
+- Infrastructure for Prodger’s Post, including an MCP server exposing it to agents.
 
 ## Let's Collaborate
-I write about agent governance at [The Interconnect](https://interconnect.prodger.cc). Reach me there or on [LinkedIn](https://linkedin.com/in/drsamprodger).
+I write about agent governance at [Prodger’s Post](https://blog.prodger.cc). Reach me there or on [LinkedIn](https://linkedin.com/in/drsamprodger).
